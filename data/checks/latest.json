@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T06:26:26Z",
+ "generated": "2026-11-29T06:20:08Z",
  "latest": {
   "pravo-tatarstan|russia/tatarstan/acts": {
    "attempt": 1,
@@ -13,34 +13,25 @@
    },
    "census": {
     "checked": 1254,
-    "current": 1250,
+    "current": 1254,
     "gone": 0,
-    "held": 1250,
-    "newest_in_repo": "2026-11-03",
-    "pending": 4,
-    "repo": 1250,
+    "held": 1254,
+    "newest_in_repo": "2026-11-27",
+    "pending": 0,
+    "repo": 1254,
     "source_in_scope": 1254
    },
-   "check_id": "ru-pravo-tatarstan-20261128T060740Z",
-   "commits": {
-    "count": 2,
-    "from": "a0e8834ae3f806da6b2d1cfb75c9e3a4111e21b1",
-    "to": "b835c628627f4d84a97e3b834263cc572e3fd3ac"
-   },
+   "check_id": "ru-pravo-tatarstan-20261129T060216Z",
+   "commits": null,
    "corpus": "russia/tatarstan/acts",
    "error": null,
-   "finished": "2026-11-28T06:08:24Z",
+   "finished": "2026-11-29T06:02:54Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region16: 1254 law-type documents listed (every page read); 1250 held here; 4 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region16: 1254 law-type documents listed (every page read); 1254 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "1600202611270001",
-     "1600202611270002",
-     "1600202611270003",
-     "1600202611270004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -48,31 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "1600202611270001",
-     "1600202611270002",
-     "1600202611270003",
-     "1600202611270004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1254 law-type documents in block region16; newest published 2026-11-27",
    "source": "pravo-tatarstan",
-   "started": "2026-11-28T06:07:40Z",
+   "started": "2026-11-29T06:02:16Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261128-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
