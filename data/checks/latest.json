@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:34:25Z",
+ "generated": "2026-12-02T06:18:24Z",
  "latest": {
   "pravo-tatarstan|russia/tatarstan/acts": {
    "attempt": 1,
@@ -12,31 +12,32 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1255,
-    "current": 1254,
+    "checked": 1257,
+    "current": 1255,
     "gone": 0,
-    "held": 1254,
-    "newest_in_repo": "2026-11-27",
-    "pending": 1,
-    "repo": 1254,
-    "source_in_scope": 1255
+    "held": 1255,
+    "newest_in_repo": "2026-11-30",
+    "pending": 2,
+    "repo": 1255,
+    "source_in_scope": 1257
    },
-   "check_id": "ru-pravo-tatarstan-20261201T061327Z",
+   "check_id": "ru-pravo-tatarstan-20261202T060154Z",
    "commits": {
     "count": 2,
-    "from": "493285f3cf5ef3deaf1f16305a3f453d21cda9ed",
-    "to": "6c7b13ca13e280b1409fbcc7ce2285d6e27f7110"
+    "from": "10988c9301363b199a5e2d05257a1e9d9f6f8736",
+    "to": "7f6e732d36307860a637448aaa11307258b4de85"
    },
    "corpus": "russia/tatarstan/acts",
    "error": null,
-   "finished": "2026-12-01T06:14:18Z",
+   "finished": "2026-12-02T06:02:43Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region16: 1255 law-type documents listed (every page read); 1254 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "note": "publication.pravo.gov.ru, block region16: 1257 law-type documents listed (every page read); 1255 held here; 2 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
    "outcome": "changed",
    "published": {
     "added": [
-     "1600202611300001"
+     "1600202612010001",
+     "1600202612010002"
     ],
     "changed": [],
     "removed": []
@@ -46,14 +47,15 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "1600202611300001"
+     "1600202612010001",
+     "1600202612010002"
     ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1255 law-type documents in block region16; newest published 2026-11-30",
+   "snapshot": "1257 law-type documents in block region16; newest published 2026-12-01",
    "source": "pravo-tatarstan",
-   "started": "2026-12-01T06:13:27Z",
+   "started": "2026-12-02T06:01:54Z",
    "unexplained": 0,
    "update": {
     "append": {
@@ -65,7 +67,7 @@
      "new_acts": []
     },
     "parts": [
-     "95-watch-20261201-001.json"
+     "95-watch-20261202-001.json"
     ]
    },
    "verify": {
@@ -75,7 +77,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 312,
+    "versions_checked": 313,
     "versions_differ": 0
    }
   }
