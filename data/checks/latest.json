@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:18:24Z",
+ "generated": "2026-12-03T06:17:58Z",
  "latest": {
   "pravo-tatarstan|russia/tatarstan/acts": {
    "attempt": 1,
@@ -13,32 +13,25 @@
    },
    "census": {
     "checked": 1257,
-    "current": 1255,
+    "current": 1257,
     "gone": 0,
-    "held": 1255,
-    "newest_in_repo": "2026-11-30",
-    "pending": 2,
-    "repo": 1255,
+    "held": 1257,
+    "newest_in_repo": "2026-12-01",
+    "pending": 0,
+    "repo": 1257,
     "source_in_scope": 1257
    },
-   "check_id": "ru-pravo-tatarstan-20261202T060154Z",
-   "commits": {
-    "count": 2,
-    "from": "10988c9301363b199a5e2d05257a1e9d9f6f8736",
-    "to": "7f6e732d36307860a637448aaa11307258b4de85"
-   },
+   "check_id": "ru-pravo-tatarstan-20261203T055901Z",
+   "commits": null,
    "corpus": "russia/tatarstan/acts",
    "error": null,
-   "finished": "2026-12-02T06:02:43Z",
+   "finished": "2026-12-03T05:59:35Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region16: 1257 law-type documents listed (every page read); 1255 held here; 2 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region16: 1257 law-type documents listed (every page read); 1257 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "1600202612010001",
-     "1600202612010002"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -46,29 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "1600202612010001",
-     "1600202612010002"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1257 law-type documents in block region16; newest published 2026-12-01",
    "source": "pravo-tatarstan",
-   "started": "2026-12-02T06:01:54Z",
+   "started": "2026-12-03T05:59:01Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261202-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
