@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:17:58Z",
+ "generated": "2026-12-04T06:18:24Z",
  "latest": {
   "pravo-tatarstan|russia/tatarstan/acts": {
    "attempt": 1,
@@ -12,26 +12,32 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1257,
+    "checked": 1258,
     "current": 1257,
     "gone": 0,
     "held": 1257,
     "newest_in_repo": "2026-12-01",
-    "pending": 0,
+    "pending": 1,
     "repo": 1257,
-    "source_in_scope": 1257
+    "source_in_scope": 1258
    },
-   "check_id": "ru-pravo-tatarstan-20261203T055901Z",
-   "commits": null,
+   "check_id": "ru-pravo-tatarstan-20261204T060106Z",
+   "commits": {
+    "count": 2,
+    "from": "2a2c390b44a406ea00ea6a57e5c8f6f07cf3d42e",
+    "to": "8be590ccc093c802798517521a245a6b72182da0"
+   },
    "corpus": "russia/tatarstan/acts",
    "error": null,
-   "finished": "2026-12-03T05:59:35Z",
+   "finished": "2026-12-04T06:02:01Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region16: 1257 law-type documents listed (every page read); 1257 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region16: 1258 law-type documents listed (every page read); 1257 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "1600202612030001"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +45,28 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "1600202612030001"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1257 law-type documents in block region16; newest published 2026-12-01",
+   "snapshot": "1258 law-type documents in block region16; newest published 2026-12-03",
    "source": "pravo-tatarstan",
-   "started": "2026-12-03T05:59:01Z",
+   "started": "2026-12-04T06:01:06Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261204-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +75,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 313,
+    "versions_checked": 314,
     "versions_differ": 0
    }
   }
