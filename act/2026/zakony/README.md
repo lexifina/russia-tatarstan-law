@@ -1,6 +1,6 @@
 # Republic of Tatarstan: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 20 versions, from 2026-02-24 (latest in force: 2026-12-03) · <http://publication.pravo.gov.ru/documents/block/region16>
+Законы 2026 · 21 versions, from 2026-02-24 (latest in force: 2026-12-04) · <http://publication.pravo.gov.ru/documents/block/region16>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -80,4 +80,7 @@
 | Закон № 80-ЗРТ | [80-zrt.md](80-zrt.md) | 1 | 2026-11-30 |
 | Закон № 81-ЗРТ | [81-zrt.md](81-zrt.md) | 1 | 2026-12-01 |
 | Закон № 82-ЗРТ | [82-zrt.md](82-zrt.md) | 1 | 2026-12-01 |
+| Закон № 83-ЗРТ | [83-zrt.md](83-zrt.md) | 1 | 2026-12-04 |
+| Закон № 84-ЗРТ | [84-zrt.md](84-zrt.md) | 1 | 2026-12-04 |
+| Закон № 85-ЗРТ | [85-zrt.md](85-zrt.md) | 1 | 2026-12-04 |
 | Закон № 9-ЗРТ | [9-zrt.md](9-zrt.md) | 1 | 2026-02-26 |
