@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:12:54Z",
+ "generated": "2026-12-10T01:08:45Z",
  "latest": {
   "pravo-tatarstan|russia/tatarstan/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1261,
     "source_in_scope": 1261
    },
-   "check_id": "ru-pravo-tatarstan-20261209T155631Z",
+   "check_id": "ru-pravo-tatarstan-20261210T004941Z",
    "commits": null,
    "corpus": "russia/tatarstan/acts",
    "error": null,
-   "finished": "2026-12-09T15:57:05Z",
+   "finished": "2026-12-10T00:50:21Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region16: 1261 law-type documents listed (every page read); 1261 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1261 law-type documents in block region16; newest published 2026-12-04",
    "source": "pravo-tatarstan",
-   "started": "2026-12-09T15:56:31Z",
+   "started": "2026-12-10T00:49:41Z",
    "unexplained": 0,
    "update": {
     "parts": []
