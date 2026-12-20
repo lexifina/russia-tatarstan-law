@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T15:12:56Z",
+ "generated": "2026-12-20T16:55:48Z",
  "latest": {
   "pravo-tatarstan|russia/tatarstan/acts": {
-   "attempt": 7,
+   "attempt": 4,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-tatarstan-20261219T150609Z",
+   "check_id": "ru-pravo-tatarstan-20261220T165024Z",
    "commits": null,
    "corpus": "russia/tatarstan/acts",
    "error": "RuntimeError: russia-tatarstan-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-19T15:06:11Z",
+   "finished": "2026-12-20T16:50:26Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-tatarstan",
-   "started": "2026-12-19T15:06:09Z",
+   "started": "2026-12-20T16:50:24Z",
    "unexplained": 0,
    "verify": null
   }
