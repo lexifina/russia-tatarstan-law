@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Tatarstan only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:11 UTC, Republic of Tatarstan: Official Internet Portal of Legal Information (region16): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:05 UTC, Republic of Tatarstan: Official Internet Portal of Legal Information (region16): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:05](checks/2026-12.md#ru-pravo-tatarstan-20261229t150552z) | pravo-tatarstan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:05](checks/2026-12.md#ru-pravo-tatarstan-20261229t140557z) | pravo-tatarstan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:05](checks/2026-12.md#ru-pravo-tatarstan-20261229t130547z) | pravo-tatarstan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:07](checks/2026-12.md#ru-pravo-tatarstan-20261229t120758z) | pravo-tatarstan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:05](checks/2026-12.md#ru-pravo-tatarstan-20261229t110546z) | pravo-tatarstan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:05](checks/2026-12.md#ru-pravo-tatarstan-20261229t100544z) | pravo-tatarstan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:05](checks/2026-12.md#ru-pravo-tatarstan-20261229t080541z) | pravo-tatarstan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:12](checks/2026-12.md#ru-pravo-tatarstan-20261229t051202z) | pravo-tatarstan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:10](checks/2026-12.md#ru-pravo-tatarstan-20261226t211059z) | pravo-tatarstan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:06](checks/2026-12.md#ru-pravo-tatarstan-20261223t080631z) | pravo-tatarstan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:12](checks/2026-12.md#ru-pravo-tatarstan-20261223t051218z) | pravo-tatarstan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +128,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 06:01](checks/2026-12.md#ru-pravo-tatarstan-20261202t060154z) | pravo-tatarstan | 10 | 2 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-tatarstan-law/compare/10988c930136...7f6e732d3630) |
 | [2026-12-01 06:13](checks/2026-12.md#ru-pravo-tatarstan-20261201t061327z) | pravo-tatarstan | 10 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-tatarstan-law/compare/493285f3cf5e...6c7b13ca13e2) |
 | [2026-11-30 06:00](checks/2026-11.md#ru-pravo-tatarstan-20261130t060038z) | pravo-tatarstan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-29 06:02](checks/2026-11.md#ru-pravo-tatarstan-20261129t060216z) | pravo-tatarstan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-28 06:07](checks/2026-11.md#ru-pravo-tatarstan-20261128t060740z) | pravo-tatarstan | 10 | 4 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-tatarstan-law/compare/a0e8834ae3f8...b835c628627f) |
-| [2026-11-27 05:56](checks/2026-11.md#ru-pravo-tatarstan-20261127t055622z) | pravo-tatarstan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
