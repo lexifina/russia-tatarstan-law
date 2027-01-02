@@ -1,6 +1,6 @@
 # Republic of Tatarstan: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 21 versions, from 2026-02-24 (latest in force: 2026-12-04) · <http://publication.pravo.gov.ru/documents/block/region16>
+Законы 2026 · 25 versions, from 2026-02-24 (latest in force: 2026-12-28) · <http://publication.pravo.gov.ru/documents/block/region16>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -83,4 +83,17 @@
 | Закон № 83-ЗРТ | [83-zrt.md](83-zrt.md) | 1 | 2026-12-04 |
 | Закон № 84-ЗРТ | [84-zrt.md](84-zrt.md) | 1 | 2026-12-04 |
 | Закон № 85-ЗРТ | [85-zrt.md](85-zrt.md) | 1 | 2026-12-04 |
+| Закон № 86-ЗРТ | [86-zrt.md](86-zrt.md) | 1 | 2026-12-24 |
+| Закон № 87-ЗРТ | [87-zrt.md](87-zrt.md) | 1 | 2026-12-23 |
+| Закон № 88-ЗРТ | [88-zrt.md](88-zrt.md) | 1 | 2026-12-25 |
+| Закон № 89-ЗРТ | [89-zrt.md](89-zrt.md) | 1 | 2026-12-25 |
 | Закон № 9-ЗРТ | [9-zrt.md](9-zrt.md) | 1 | 2026-02-26 |
+| Закон № 90-ЗРТ | [90-zrt.md](90-zrt.md) | 1 | 2026-12-25 |
+| Закон № 91-ЗРТ | [91-zrt.md](91-zrt.md) | 1 | 2026-12-25 |
+| Закон № 92-ЗРТ | [92-zrt.md](92-zrt.md) | 1 | 2026-12-25 |
+| Закон № 93-ЗРТ | [93-zrt.md](93-zrt.md) | 1 | 2026-12-25 |
+| Закон № 94-ЗРТ | [94-zrt.md](94-zrt.md) | 1 | 2026-12-25 |
+| Закон № 95-ЗРТ | [95-zrt.md](95-zrt.md) | 1 | 2026-12-25 |
+| Закон № 96-ЗРТ | [96-zrt.md](96-zrt.md) | 1 | 2026-12-25 |
+| Закон № 97-ЗРТ | [97-zrt.md](97-zrt.md) | 1 | 2026-12-28 |
+| Закон № 98-ЗРТ | [98-zrt.md](98-zrt.md) | 1 | 2026-12-28 |
